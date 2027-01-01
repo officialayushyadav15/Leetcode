@@ -133,6 +133,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/officialayushyadav15/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/officialayushyadav15/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/officialayushyadav15/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/officialayushyadav15/Leetcode/tree/master/0278-first-bad-version) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/officialayushyadav15/Leetcode/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [2540-minimum-common-value](https://github.com/officialayushyadav15/Leetcode/tree/master/2540-minimum-common-value) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/officialayushyadav15/Leetcode/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -335,4 +336,8 @@
 |  |
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/officialayushyadav15/Leetcode/tree/master/1096-brace-expansion-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/officialayushyadav15/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
